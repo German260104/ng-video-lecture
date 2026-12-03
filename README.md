@@ -8,3 +8,8 @@ NOTE: sadly I did not go too much into model initialization in the video lecture
 ### License
 
 MIT
+
+## Mi Aprendizaje
+
+Aqui voy a anotar todo lo que apredni en este proyecto. 
+Aqui tambien anoto todas las actualizacione que voy a hacer en el archivo.
